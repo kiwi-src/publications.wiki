@@ -1,8 +1,3 @@
----
-title: Publications
-heading: Publications
-layout: post
----
 # 2023
 <br />
 **Sascha Schramm:**
