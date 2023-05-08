@@ -1,7 +1,7 @@
 # 2023
 <br />
 **Sascha Schramm:**
-"Simple example of unobserved confounders and language models" GitHub, 2023. [Online]. Available: [https://github.com/saschaschramm/unobserved-confounders](https://github.com/saschaschramm/unobserved-confounders) [Accessed: May 4, 2023].
+"Simple example of unobserved confounders and language models" GitHub, 2023. [Online]. Available: [https://github.com/saschaschramm/unobserved-confounders](https://github.com/saschaschramm/unobserved-confounders)
 <br />
 <br />
 **Sascha Schramm:**
