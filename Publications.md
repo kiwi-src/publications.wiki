@@ -8,6 +8,8 @@
 "Researching the reinforcement learning algorithm of ChatGPT" GitHub, 2023. [Online]. Available: [https://github.com/saschaschramm/tiny-chatgpt](https://github.com/saschaschramm/tiny-chatgpt) [Accessed: May 4, 2023]
 <br />
 
+[https://github.com/saschaschramm/tiny-chatgpt](https://github.com/saschaschramm/tiny-chatgpt)
+
 # 2022
 <br />
 **Samuel Kopmann, Hauke Heseding, and Martina Zitterbart**
