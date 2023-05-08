@@ -1,3 +1,8 @@
+---
+title: Publications
+heading: Publications
+layout: post
+---
 # 2023
 <br />
 **Sascha Schramm:**
@@ -37,6 +42,10 @@
 **Samuel Kopmann, Hauke Heseding, and Martina Zitterbart**
 "HollywooDDoS: Detecting Volumetric Attacks in Moving Images of Network Traffic", In Proc. 47th IEEE Conf. on Local Computer Networks (LCN), 90–97, Institute of Electrical and Electronics Engineers (IEEE). doi:10.1109/LCN53696.2022.9843465
 <br />
+<br />
+**Sascha Schramm:**
+"Analysis of OpenAI's ChatGPT" GitHub, 2022. [Online]. Available: [https://github.com/saschaschramm/chatgpt](https://github.com/saschaschramm/chatgpt) [Accessed: May 4, 2023[.
+<br />
 
 # 2021
 <br />
@@ -46,6 +55,14 @@
 <br />
 **David Monschein and Oliver P. Waldhorst:**
 "SPCAuth: Scalable and Privacy-Preserving Continuous Authentication for Web Applications.", In Proc. 46th IEEE Conf. on Local Computer Networks (LCN), Virt. Conf., 2021.
+<br />
+<br />
+**Timo Klimmeck:**
+"Fix a bug in Yggdrasil Decision Forests", GitHub, 2021. [Online]. Available: [https://github.com/google/yggdrasil-decision-forests/issues/13](https://github.com/google/yggdrasil-decision-forests/issues/13) [Accessed: May 4, 2023].
+<br />
+<br />
+**Sascha Schramm:**
+"A tiny Python implementation of the XGBoost C++ library" GitHub, 2021. [Online]. Available: [https://github.com/kiwi-src/tiny-xgboost](https://github.com/kiwi-src/tiny-xgboost) [Accessed: May 4, 2023].
 <br />
 <br />
 **David Monschein, José Antonio Peregrina Pérez, Tim Piotrowski, Zoltán Nochta, Oliver P. Waldhorst, and Christian Zirpins:**
@@ -66,3 +83,7 @@
 <br />
 **David Monschein, José Antonio Peregrina Pérez, Tim Piotrowski, Zoltán Nochta, Oliver P. Waldhorst and Christian Zirpins:**
 "KIWI: Artificial Intelligence in Secure Web Infrastructures", Forschung aktuell 2021, Hochschule Karlsruhe, p. 40-43.
+<br />
+<br />
+**Sascha Schramm:**
+"Fix a bug that prevented reloading of MLflow Models based on the TensorFlow SavedModel format, PR #4223, PR #4319", GitHub, 2021. [Online]. Available: [https://github.com/mlflow/mlflow/blob/master/CHANGELOG.md#1180-2021-06-18](https://github.com/mlflow/mlflow/blob/master/CHANGELOG.md#1180-2021-06-18) [Accessed: May 4, 2023].
